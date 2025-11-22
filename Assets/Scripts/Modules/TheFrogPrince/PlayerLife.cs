@@ -33,7 +33,8 @@ public class PlayerLife : MonoBehaviour
 
   private void Die()
   {
-    _rb.bodyType = RigidbodyType2D.Static;
+    // _rb.bodyType = RigidbodyType2D.Static;
+    _rb.simulated = false;
     _anim.SetTrigger("death");
   }
 

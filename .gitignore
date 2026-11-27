@@ -3,8 +3,8 @@
 [Ll]ogs/
 [Tt]emp/
 [Oo]bj/
-Build/
-Builds/
+[Bb]uild/
+[Bb]uilds/
 MemoryCaptures/
 
 /*.csproj

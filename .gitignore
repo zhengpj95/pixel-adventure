@@ -7,12 +7,18 @@ Build/
 Builds/
 MemoryCaptures/
 
+/*.csproj
+/*.sln
+/*.DotSettings.user
+
 # 用户设置
 UserSettings/
 
 # IDE 配置
 .vs/
 .vscode/
+.codely-cli/
+.idea/
 
 # 系统文件
 .DS_Store

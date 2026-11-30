@@ -3,7 +3,7 @@ using UnityEngine;
 /**
  * 相机跟随人物
  */
-public class Camera : MonoBehaviour
+public class CameraFollow : MonoBehaviour
 {
   public Transform player;
 
